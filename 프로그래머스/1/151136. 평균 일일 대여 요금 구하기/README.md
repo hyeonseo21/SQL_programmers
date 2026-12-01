@@ -1,4 +1,4 @@
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/96a30d21-6108-4f81-92f6-4ada97042559" /># [level 1] 평균 일일 대여 요금 구하기 - 151136 
+# [level 1] 평균 일일 대여 요금 구하기 - 151136 
 
 [문제 링크](https://school.programmers.co.kr/learn/courses/30/lessons/151136) 
 
