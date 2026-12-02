@@ -14,4 +14,8 @@
 
 2026년 12월 02일 18:36:05
 
+### 배운점
+
+ORDER BY에서 기준이 2개라면 ,로 구분해주면 된다. 
+
 > 출처: 프로그래머스 코딩 테스트 연습, https://school.programmers.co.kr/learn/challenges
