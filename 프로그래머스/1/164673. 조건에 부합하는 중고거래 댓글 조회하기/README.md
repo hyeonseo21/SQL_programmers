@@ -27,7 +27,8 @@ SELECT B.TITLE, B.BOARD_ID, R.REPLY_ID, R.WRITER_ID, R.CONTENTS, R.CREATED_DATE
 FROM USED_GOODS_BOARD AS B JOIN USED_GOODS_REPLY AS R USING(BOARD_ID)
 WHERE B.CREATED_DATE DATE_FORMAT(B.CREATED_DATE, '%Y-%m')'2022-10' ORDER BY R.CREATED_DATE, B.TITLE;
 ```
-=> 아직 익숙하지는 않지만 이런식으로도 쓸 수 있따.  
+=> 아직 익숙하지는 않지만 이런식으로도 쓸 수 있따. 
+=> 이때 연도는 Y 달은 m이다. 대문자 소문자 구분해야 한다.   
 
 또 추가적으로 지금은 테이블에 초까지는 안 들어가져 있지만 만약 그렇게 되어있어서 연도와 달만 뽑고 싶다면 마찬가지로 DATE_FORMAT을 활용 가능하다.  
 ```sql
